@@ -1,5 +1,11 @@
 # Wildhaven downloads
 
-This repository only holds Wildhaven game releases. The game's launcher ("Play Wildhaven.bat") checks the latest release here and installs it automatically, keeping your saves.
+This repository only holds Wildhaven game releases for Windows.
 
-To install: download the latest `Wildhaven-*.zip` from a friend (or join the parts from the latest release), extract it, and run **Play Wildhaven.bat**.
+**New players**
+
+1. Download [Wildhaven-Setup.zip](https://github.com/DeeLee678ca/Wildhaven-Releases/releases/latest/download/Wildhaven-Setup.zip).
+2. Right-click it, choose **Extract All**, and open the extracted folder.
+3. Run **Play Wildhaven.bat**. The first run downloads the whole game (about 3.7 GB; have 10 GB free), then starts it.
+
+**Already have the game?** Just run **Play Wildhaven.bat**. It installs the newest version automatically and keeps your saves.
