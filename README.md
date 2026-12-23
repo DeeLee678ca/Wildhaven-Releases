@@ -9,3 +9,7 @@ This repository only holds Wildhaven game releases for Windows.
 3. Run **Play Wildhaven.bat**. The first run downloads the whole game (about 3.7 GB; have 10 GB free), then starts it.
 
 **Already have the game?** Just run **Play Wildhaven.bat**. It installs the newest version automatically and keeps your saves.
+
+**Animals**
+
+How to catch, tame, breed and use the animals: [Animal Guide](ANIMALS.md).
