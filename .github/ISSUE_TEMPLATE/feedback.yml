@@ -1,0 +1,29 @@
+name: Wildhaven feedback
+description: Report a problem, share an idea, or say what you love
+title: "[Feedback] "
+labels: ["feedback"]
+assignees: ["DeeLee678ca"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping make Wildhaven better! This page is public, so leave out private details. You can drag a screenshot into the first box.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what would you like to see?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: For a problem, what were you doing just before it?
+  - type: input
+    id: kind
+    attributes:
+      label: Kind
+      placeholder: Problem, Idea, Love it or Other
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: Shown in the bottom corner of the main menu
